@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/33966a4e-def9-46b0-872c-009795a33a62" /># Capstone
+
 한국어 소개 글이 아래에 나와있습니다.
 
 The Korean introduction is above, and the English introduction follows below.
